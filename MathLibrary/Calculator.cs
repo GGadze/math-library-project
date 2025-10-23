@@ -41,20 +41,37 @@ namespace MathLibrary
         }
         public static long Factorial(double a)
         {
-            if (a == 0 || a == 1)
+            try
             {
-                return 1;
-            }
-            else if (a < 0) { throw new DivideByZeroException("Число не можт быть отрицательное"); }
-            else {
-                long c = 1;
-                for (int i = 2; i <= a; i++)
+                if (a == 0 || a == 1)
+                {
+                    return 1;
+                }
+                else if (a < 0)
+                {
+                    throw new DivideByZeroException("Число не может быть отрицательным");
+                }
+                else if ((long)a / a != 1)
+                {
+                    throw new Exception("Число должно быть целым");
+                }
+                else
+                {
+                    long c = 1;
+                    for (int i = 2; i <= a; i++)
                     {
                         c *= i;
                     }
-                return c; 
+                    return c;
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"\nОшибка: {ex.Message}");
+                return 0;
             }
         }
+
         public static string SolveQuadratic(double a, double b, double c, out double? x1, out double? x2)
         {
             x1 = null;
