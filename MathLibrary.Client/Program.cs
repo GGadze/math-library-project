@@ -33,6 +33,27 @@ namespace MathLibrary.Client
             Console.WriteLine($"Возведение в степень: {a} ^ {b} = {Calculator.Power(a, b)}");
             Console.WriteLine($"Факториал: {z} ! = {Calculator.Factorial(z)}");
             Console.WriteLine($"Квадратное уравнение: {a}x^2 + {b}x + {c} = 0\n{Calculator.SolveQuadratic(a, b, c, out double? x1, out double? x2)}");
+
+            Console.WriteLine("\n--- Новые методы ---");
+
+            // 1. Площадь круга
+            double radius = 3;
+            double area = Calculator.CircleArea(radius);
+            Console.WriteLine($"Площадь круга с радиусом {radius} = {area:F2}");
+
+            // 2. Конвертация температур
+            double tempC = 25;
+            double tempF = Calculator.CelsiusToFahrenheit(tempC);
+            Console.WriteLine($"{tempC}°C = {tempF:F2}°F");
+
+            tempF = 77;
+            tempC = Calculator.FahrenheitToCelsius(tempF);
+            Console.WriteLine($"{tempF}°F = {tempC:F2}°C");
+
+            // 3. Расчет гипотенузы
+            double side1 = 3, side2 = 4;
+            double hypotenuse = Calculator.Hypotenuse(side1, side2);
+            Console.WriteLine($"Гипотенуза треугольника со сторонами {side1} и {side2} = {hypotenuse:F2}");
         }
     }
 }

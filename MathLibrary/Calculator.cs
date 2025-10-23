@@ -119,7 +119,34 @@ namespace MathLibrary
 
             return true;
         }
-        
+
+        // ------------------ Новые методы ------------------
+
+        // 1. Площадь круга
+        public static double CircleArea(double radius)
+        {
+            if (radius < 0)
+            {
+                Console.WriteLine("Ошибка: радиус не может быть отрицательным");
+                return 0;
+            }
+            return Math.PI * radius * radius;
+        }
+
+        // 2. Конвертация температур
+        public static double CelsiusToFahrenheit(double celsius) => (celsius * 9 / 5) + 32;
+        public static double FahrenheitToCelsius(double fahrenheit) => (fahrenheit - 32) * 5 / 9;
+
+        // 3. Расчет гипотенузы
+        public static double Hypotenuse(double a, double b)
+        {
+            if (a < 0 || b < 0)
+            {
+                Console.WriteLine("Ошибка: стороны треугольника не могут быть отрицательными");
+                return 0;
+            }
+            return Math.Sqrt(a * a + b * b);
+        }
 
     }
 }
