@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace MathLibrary
 {
-    public class Calculator
+    public class Calculator //СУПЕР ОПТИМИЗИРОВАННЫЙ
     {
         public static double Add(double a, double b) //сложение
         {
@@ -49,11 +49,11 @@ namespace MathLibrary
                 }
                 else if (a < 0)
                 {
-                    throw new DivideByZeroException("Число не может быть отрицательным");
+                    throw new DivideByZeroException("Число не может быть отрицательным!");
                 }
                 else if ((long)a / a != 1)
                 {
-                    throw new Exception("Число должно быть целым");
+                    throw new Exception("Число должно быть целым!");
                 }
                 else
                 {
