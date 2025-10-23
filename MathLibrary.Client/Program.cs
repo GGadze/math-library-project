@@ -11,7 +11,7 @@ namespace MathLibrary.Client
         static void Main(string[] args)
         {
             Console.WriteLine("=== Демонстрация работы MathLibrary.dll ===\n");
-            double a = 1, b = -3, c = 2, z = -5;
+            double a = 1, b = -3, c = 4, z = 5;
             Console.WriteLine($"Сложение: {a} + {b} = {Calculator.Add(a, b)}");
             try
             {
