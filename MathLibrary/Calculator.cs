@@ -8,22 +8,22 @@ namespace MathLibrary
 {
     public class Calculator
     {
-        public static double Add(double a, double b)
+        public static double Add(double a, double b) //сложение
         {
             double c = a+b;
             return c;
         }
-        public static double Subtract(double a, double b)
+        public static double Subtract(double a, double b) //вычитание
         {
             double c = a - b;
             return c;
         }
-        public static double Multiply(double a, double b)
+        public static double Multiply(double a, double b) //умножение
         {
             double c = a * b;
             return c;
         }
-        public static double Divide(double a, double b)
+        public static double Divide(double a, double b) //деление
         {
             if (b == 0)
             {
@@ -34,12 +34,12 @@ namespace MathLibrary
                 return c;
             }
         }
-        public static double Power(double a, double b)
+        public static double Power(double a, double b) //возведение в степень
         {
             double c = Math.Pow(a,b);
             return c;
         }
-        public static long Factorial(double a)
+        public static long Factorial(double a) //вычисление факториала
         {
             try
             {
@@ -72,7 +72,7 @@ namespace MathLibrary
             }
         }
 
-        public static string SolveQuadratic(double a, double b, double c, out double? x1, out double? x2)
+        public static string SolveQuadratic(double a, double b, double c, out double? x1, out double? x2) //решение квадратного уравнение
         {
             x1 = null;
             x2 = null;
@@ -106,7 +106,7 @@ namespace MathLibrary
             }
             return  $"x1 = {x1}, x2 = {x2}";
         }
-        public static bool IsPrime(int number)
+        public static bool IsPrime(int number) //проверка числа на простоту
         {
             if (number <= 1)
                 return false;
